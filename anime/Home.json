@@ -2,8 +2,742 @@
   "fileName": "Home.json",
   "description": "مسلسلات أنمي الصفحة الأولى حية من الشبكة",
   "totalSeries": 54,
-  "lastUpdated": "2026-12-07T08:48:11.598Z",
+  "lastUpdated": "2026-12-08T02:29:19.518Z",
   "series": [
+    {
+      "id": "266003",
+      "title": "انمي Pokemon (2023) الحلقة 158 مترجمة",
+      "url": "https://topcinemaa.here/%d8%a7%d9%86%d9%85%d9%8a-pokemon-2023-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-158-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcinemaa.here/?p=266003",
+      "image": "https://topcinemaa.here/wp-content/uploads/2023/05/MV5BZWEzMWFmMDctMDNmNi00NzVjLTgyNmQtNGY5Nzc1N2E4MGM0XkEyXkFqcGdeQXVyNzI3NjY3NjQ@.jpg_V1_SX700-461x650.jpg",
+      "imdbRating": "8.3",
+      "story": "انمي بوكيمون جديد تمامًا! انضم إلى شخصيتين جديدتين وثلاثة وحوش بوكيمون مبتدئين أثناء مغامرتهم عبر عالم البوكيمون المثير!",
+      "details": {
+        "قسم الانمي": [
+          "مسلسلات انمي"
+        ],
+        "نوع الانمي": [
+          "اكشن",
+          "كرتون",
+          "مغامرة"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2023"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcinemaa.here/%d8%a7%d9%86%d9%85%d9%8a-pokemon-2023-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-158-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-x7z9cal68ugi.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/x7z9cal68ugi.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/h230aki705sl",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/2afqs",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/duavqpuyktgj",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/4D70DDDC28E62EF",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/8c6769c0c4c82014bbef5b4ecb3d6831",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/j1j0",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/3yLdo",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-08T02:27:08.303Z"
+    },
+    {
+      "id": "265540",
+      "title": "انمي Meitantei Precure الحلقة 44 مترجمة",
+      "url": "https://topcinemaa.here/%d8%a7%d9%86%d9%85%d9%8a-meitantei-precure-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-44-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcinemaa.here/?p=265540",
+      "image": "https://topcinemaa.here/wp-content/uploads/2026/02/MV5BMmU5NzE4NTItYzlkOS00OWU0LTliMjMtMTlhZDRjODU3ZjhmXkEyXkFqcGc@._V1_-458x650.jpg",
+      "imdbRating": null,
+      "story": "تنتقل فتاة تبلغ من العمر 14 عامًا من عام 2027 إلى عام 1999 بواسطة جنية، حيث تلتقي بمراهقة تطمح لأن تصبح محققة. وعندما تحدث سرقات غامضة، تتحولان إلى المحققة النجمة بريتي كيور لحل الجرائم وحماية مدينتهما باستخدام مهاراتهما الاستنتاجية.",
+      "details": {
+        "قسم الانمي": [
+          "مسلسلات انمي"
+        ],
+        "نوع الانمي": [
+          "اكشن",
+          "كرتون",
+          "مغامرة"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2026"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcinemaa.here/%d8%a7%d9%86%d9%85%d9%8a-meitantei-precure-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-44-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-iakaaya5ywo0.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/iakaaya5ywo0.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/howu4bh6mh3k",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/2afh7",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/0goyt4mwkbmx",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/CF4286DAF7D1680",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/64170dc033fcab2da66b96561df028ab",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/ndpI",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/1wSzp",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-08T02:27:10.739Z"
+    },
+    {
+      "id": "216932",
+      "title": "مسلسل Bob’s Burgers الموسم 16 الحلقة الخاصة مترجمة",
+      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-bobs-burgers-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-16-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-9-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-2/",
+      "shortLink": "https://topcinemaa.here/?p=216932",
+      "image": "https://topcinemaa.here/wp-content/uploads/2025/12/ehQeBHdBejwrk11N2EMMgT2HV8a-433x650.jpg",
+      "imdbRating": "8.2",
+      "story": "من أجل لم شمل أسرتهما الصغيرة، يستثمر (بوب) و(تينا) أموالهما في مطعم لبيع (البرجر). حيث يديرانه رفقة بناتهما الثلاثة، بينما تحاول كل منهن التعامل مع مشكلاتها الخاصة.",
+      "details": {
+        "قسم الانمي": [
+          "مسلسلات اجنبي",
+          "مسلسلات انمي"
+        ],
+        "نوع الانمي": [
+          "كرتون",
+          "كوميدي"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2025"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-bobs-burgers-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-16-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-9-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-2/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-2yflk42phoo6.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/2yflk42phoo6.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/nbeu8rcgin77",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/2QcMV",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/gztu6j0kxik4",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/A23B8B3981B2A86",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/2d367c5c018d8b6608475c33fd9986ef",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/j1hr",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/3yL14",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-08T02:27:13.114Z"
+    },
+    {
+      "id": "265903",
+      "title": "انمي Pokemon (2023) الحلقة 157 مترجمة",
+      "url": "https://topcinemaa.here/%d8%a7%d9%86%d9%85%d9%8a-pokemon-2023-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-157-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcinemaa.here/?p=265903",
+      "image": "https://topcinemaa.here/wp-content/uploads/2023/05/MV5BZWEzMWFmMDctMDNmNi00NzVjLTgyNmQtNGY5Nzc1N2E4MGM0XkEyXkFqcGdeQXVyNzI3NjY3NjQ@.jpg_V1_SX700-461x650.jpg",
+      "imdbRating": "8.3",
+      "story": "انمي بوكيمون جديد تمامًا! انضم إلى شخصيتين جديدتين وثلاثة وحوش بوكيمون مبتدئين أثناء مغامرتهم عبر عالم البوكيمون المثير!",
+      "details": {
+        "قسم الانمي": [
+          "مسلسلات انمي"
+        ],
+        "نوع الانمي": [
+          "اكشن",
+          "كرتون",
+          "مغامرة"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2023"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcinemaa.here/%d8%a7%d9%86%d9%85%d9%8a-pokemon-2023-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-157-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-m8xy1unt2eby.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/m8xy1unt2eby.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/4bqoh9bo36w4",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/2afl6",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/fmojojctraz1",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/2E4A1E02D5358A7",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/2490a27134021637cc922aca5cbd1051",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/j1hv",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/2SNz5",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-08T02:27:15.477Z"
+    },
+    {
+      "id": "265841",
+      "title": "انمي Psyren الحلقة 7 مترجمة",
+      "url": "https://topcinemaa.here/%d8%a7%d9%86%d9%85%d9%8a-psyren-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-7-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcinemaa.here/?p=265841",
+      "image": "https://topcinemaa.here/wp-content/uploads/2026/10/MV5BOTVlYzMzNmQtNTY1Yi00ZDZiLTgwOGYtN2Q0OWI4ZTBhOTIzXkEyXkFqcGc@._V1_-scaled-433x650.jpg",
+      "imdbRating": null,
+      "story": "“أغيها يوشينا”، طالب ثانوي واثق من نفسه يساعد الآخرين مقابل المال. في أحد الأيام، يعثر على بطاقة غامضة تحمل كلمة “Psyren”، ثم يكتشف أن زميلته “ساكوراكو أماميا” تمتلك بطاقة مماثلة وتطلب منه إنقاذها قبل أن تختفي فجأة. في محاولة لمعرفة ما حدث لها، يتصل أغيها بالرقم الموجود على البطاقة، ليجد نفسه منجذبًا إلى عالم غريب وخطير يُعرف باسم “Psyren”، تسكنه مخلوقات مرعبة تُسمى “Taboo”. هناك، يدخل أغيها وساكوراكو في لعبة حياة أو موت، ويكتسبان قدرات نفسية تُعرف باسم “PSI”، ليبدآ القتال من أجل النجاة والعثور على طريق يعيدهما إلى موطنهما.",
+      "details": {
+        "قسم الانمي": [
+          "مسلسلات انمي"
+        ],
+        "نوع الانمي": [
+          "اكشن",
+          "كرتون",
+          "مغامرة"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2026"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcinemaa.here/%d8%a7%d9%86%d9%85%d9%8a-psyren-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-7-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-t5ge85q3cpzz.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/t5ge85q3cpzz.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/hkmyzfq76r3f",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/2afm5",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/rd7fggsn5z45",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/658D364870A71E0",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/c0076158e493eaa194b4d40f9635a200",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/eP96",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/3yL3p",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-08T02:27:17.881Z"
+    },
+    {
+      "id": "265732",
+      "title": "مسلسل The Simpsons الموسم 38 الحلقة 10 مترجمة",
+      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-simpsons-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-38-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-10-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcinemaa.here/?p=265732",
+      "image": "https://topcinemaa.here/wp-content/uploads/2026/09/dl0hTYMUi6R843M8etyrzsynxPz-scaled-433x650.jpg",
+      "imdbRating": "8.6",
+      "story": "تدور أحداث المسلسل في قالب كوميدي حول المغامرات الساخرة والغريبة لعائلة سبمسون وكافة سكان مدينة سبرينجفيلد .",
+      "details": {
+        "قسم الانمي": [
+          "مسلسلات انمي"
+        ],
+        "نوع الانمي": [
+          "كرتون",
+          "كوميدي"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2026"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-simpsons-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-38-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-10-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-rkt8u22baa46.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/rkt8u22baa46.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/kb6pg1ze5r67",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/2QcN0",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/bdqy5t927xmh",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/5574BAA5367A655",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/2367bebfb4b1277a7dd2f57d6e829ba1",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/j1hs",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/3yL1a",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-08T02:27:20.280Z"
+    },
+    {
+      "id": "265840",
+      "title": "انمي Tensei Goblin dakedo Shitsumon Aru الحلقة 10 مترجمة",
+      "url": "https://topcinemaa.here/%d8%a7%d9%86%d9%85%d9%8a-tensei-goblin-dakedo-shitsumon-aru-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-10-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcinemaa.here/?p=265840",
+      "image": "https://topcinemaa.here/wp-content/uploads/2026/10/MV5BN2EyNDM4YTMtNWZhZS00MDFlLTlhZjgtNTQ3NTFiZDcyODg5XkEyXkFqcGc@._V1_-scaled-461x650.jpg",
+      "imdbRating": null,
+      "story": "“أكيرا ياغامي”، موظف طيب القلب اعتاد مساعدة الآخرين حتى على حساب نفسه. وبعد أن يموت أثناء إنقاذ طفل من حادث سير، يجد نفسه وقد أُعيد تجسيده في عالم آخر على هيئة غوبلن. ورغم أن الغوبلن لا يعيشون عادة سوى سبعة أيام، يكتشف أكيرا أن قدراته الجديدة تسمح له بتجاوز هذا العمر القصير، لتبدأ رحلته نحو أن يصبح أقوى غوبلن في العالم.",
+      "details": {
+        "قسم الانمي": [
+          "مسلسلات انمي"
+        ],
+        "نوع الانمي": [
+          "فانتازيا",
+          "كرتون"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2026"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcinemaa.here/%d8%a7%d9%86%d9%85%d9%8a-tensei-goblin-dakedo-shitsumon-aru-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-10-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-d935ldj2yxmq.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/d935ldj2yxmq.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/yg08amxw5cvq",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/2afky",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/7rqvhtijje00",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/86060F6DD1C0C9F",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/3a5c36f2abda1c2b895e3316e9ceccd9",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/j1hq",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/3yL12",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-08T02:27:22.692Z"
+    },
+    {
+      "id": "263971",
+      "title": "انمي Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu الحلقة 10 مترجمة",
+      "url": "https://topcinemaa.here/%d8%a7%d9%86%d9%85%d9%8a-doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-10-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcinemaa.here/?p=263971",
+      "image": "https://topcinemaa.here/wp-content/uploads/2026/10/MV5BMmIwNDY4NWEtZmFjMC00ZGI5LThiZDctOWFiNzQzYTFhZmRlXkEyXkFqcGc@._V1_FMjpg_UX848_-460x650.jpg",
+      "imdbRating": null,
+      "story": "في عمق الغابة، وعلى ضفة البحيرة، يقع كوخٌ دافئٌ تعمّه الفوضى وتعيش فيه ساحرةٌ غامضةٌ يخشاها الجميع. لكنّ حقيقتها هي أنها شابةٌ جميلةٌ تُدعى \"روز\"، تعلمت فنّ إعداد الجرعات السحرية على يد جدتها الحكيمة. ورغم أنها تعتز بحياتها المنعزلة والهادئة، إلا أن قلبهَا يضجّ بشوقٍ دفينٍ لفارسٍ وسيمٍ رأته ذات مرة، يُدعى السير \"هاريج عزم\".",
+      "details": {
+        "قسم الانمي": [
+          "مسلسلات انمي"
+        ],
+        "نوع الانمي": [
+          "رومانسي",
+          "فانتازيا",
+          "كرتون"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2026"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcinemaa.here/%d8%a7%d9%86%d9%85%d9%8a-doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-10-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-8clzxj00wr57.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/8clzxj00wr57.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/a9b4epdlguhz",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/2afkx",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/zdrp7itczsvz",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/387605BB15E7DD1",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/0e8f33989d0eb187d00b903cb2a029e6",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/j1hp",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/3yL11",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-08T02:27:25.106Z"
+    },
     {
       "id": "265849",
       "title": "مسلسل Zootopia الموسم الاول الحلقة 6 والاخيرة مترجمة",
@@ -95,7 +829,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:26.177Z"
+      "scrapedAt": "2026-12-08T02:27:27.413Z"
     },
     {
       "id": "265848",
@@ -188,7 +922,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:28.392Z"
+      "scrapedAt": "2026-12-08T02:27:29.783Z"
     },
     {
       "id": "265847",
@@ -281,7 +1015,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:30.295Z"
+      "scrapedAt": "2026-12-08T02:27:32.117Z"
     },
     {
       "id": "265846",
@@ -374,7 +1108,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:32.192Z"
+      "scrapedAt": "2026-12-08T02:27:34.537Z"
     },
     {
       "id": "265845",
@@ -467,7 +1201,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:34.171Z"
+      "scrapedAt": "2026-12-08T02:27:36.902Z"
     },
     {
       "id": "264820",
@@ -560,7 +1294,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:36.049Z"
+      "scrapedAt": "2026-12-08T02:27:39.228Z"
     },
     {
       "id": "143715",
@@ -652,7 +1386,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:39.118Z"
+      "scrapedAt": "2026-12-08T02:27:42.172Z"
     },
     {
       "id": "143714",
@@ -744,7 +1478,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:41.119Z"
+      "scrapedAt": "2026-12-08T02:27:44.454Z"
     },
     {
       "id": "142072",
@@ -836,7 +1570,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:42.999Z"
+      "scrapedAt": "2026-12-08T02:27:46.899Z"
     },
     {
       "id": "142071",
@@ -928,7 +1662,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:44.874Z"
+      "scrapedAt": "2026-12-08T02:27:49.362Z"
     },
     {
       "id": "142070",
@@ -1020,7 +1754,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:46.845Z"
+      "scrapedAt": "2026-12-08T02:27:51.683Z"
     },
     {
       "id": "140921",
@@ -1112,7 +1846,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:48.824Z"
+      "scrapedAt": "2026-12-08T02:27:54.103Z"
     },
     {
       "id": "140920",
@@ -1204,7 +1938,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:50.785Z"
+      "scrapedAt": "2026-12-08T02:27:56.582Z"
     },
     {
       "id": "140919",
@@ -1296,7 +2030,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:52.668Z"
+      "scrapedAt": "2026-12-08T02:27:59.057Z"
     },
     {
       "id": "139572",
@@ -1388,7 +2122,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:54.607Z"
+      "scrapedAt": "2026-12-08T02:28:01.512Z"
     },
     {
       "id": "139544",
@@ -1480,7 +2214,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:56.455Z"
+      "scrapedAt": "2026-12-08T02:28:03.946Z"
     },
     {
       "id": "265537",
@@ -1578,7 +2312,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:46:58.348Z"
+      "scrapedAt": "2026-12-08T02:28:06.295Z"
     },
     {
       "id": "265706",
@@ -1671,7 +2405,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:00.414Z"
+      "scrapedAt": "2026-12-08T02:28:08.731Z"
     },
     {
       "id": "265705",
@@ -1764,7 +2498,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:02.214Z"
+      "scrapedAt": "2026-12-08T02:28:11.176Z"
     },
     {
       "id": "265704",
@@ -1857,7 +2591,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:04.084Z"
+      "scrapedAt": "2026-12-08T02:28:13.696Z"
     },
     {
       "id": "265703",
@@ -1950,7 +2684,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:06.162Z"
+      "scrapedAt": "2026-12-08T02:28:16.136Z"
     },
     {
       "id": "265702",
@@ -2043,7 +2777,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:08.241Z"
+      "scrapedAt": "2026-12-08T02:28:18.561Z"
     },
     {
       "id": "265700",
@@ -2136,7 +2870,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:10.326Z"
+      "scrapedAt": "2026-12-08T02:28:20.966Z"
     },
     {
       "id": "265699",
@@ -2229,7 +2963,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:12.198Z"
+      "scrapedAt": "2026-12-08T02:28:23.402Z"
     },
     {
       "id": "265698",
@@ -2322,7 +3056,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:14.282Z"
+      "scrapedAt": "2026-12-08T02:28:25.828Z"
     },
     {
       "id": "265697",
@@ -2415,7 +3149,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:16.144Z"
+      "scrapedAt": "2026-12-08T02:28:28.232Z"
     },
     {
       "id": "265696",
@@ -2508,7 +3242,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:18.106Z"
+      "scrapedAt": "2026-12-08T02:28:30.672Z"
     },
     {
       "id": "265695",
@@ -2601,7 +3335,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:19.985Z"
+      "scrapedAt": "2026-12-08T02:28:33.380Z"
     },
     {
       "id": "265694",
@@ -2694,7 +3428,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:22.057Z"
+      "scrapedAt": "2026-12-08T02:28:36.055Z"
     },
     {
       "id": "265693",
@@ -2787,7 +3521,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:24.160Z"
+      "scrapedAt": "2026-12-08T02:28:38.522Z"
     },
     {
       "id": "265692",
@@ -2880,7 +3614,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:26.336Z"
+      "scrapedAt": "2026-12-08T02:28:41.273Z"
     },
     {
       "id": "265691",
@@ -2973,7 +3707,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:28.213Z"
+      "scrapedAt": "2026-12-08T02:28:43.726Z"
     },
     {
       "id": "265689",
@@ -3066,7 +3800,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:30.106Z"
+      "scrapedAt": "2026-12-08T02:28:46.143Z"
     },
     {
       "id": "265688",
@@ -3159,7 +3893,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:32.006Z"
+      "scrapedAt": "2026-12-08T02:28:48.800Z"
     },
     {
       "id": "265687",
@@ -3252,7 +3986,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:34.074Z"
+      "scrapedAt": "2026-12-08T02:28:51.200Z"
     },
     {
       "id": "265686",
@@ -3345,7 +4079,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:36.142Z"
+      "scrapedAt": "2026-12-08T02:28:53.639Z"
     },
     {
       "id": "265685",
@@ -3438,7 +4172,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:38.009Z"
+      "scrapedAt": "2026-12-08T02:28:56.061Z"
     },
     {
       "id": "265684",
@@ -3531,7 +4265,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:39.897Z"
+      "scrapedAt": "2026-12-08T02:28:58.559Z"
     },
     {
       "id": "265683",
@@ -3624,7 +4358,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:41.708Z"
+      "scrapedAt": "2026-12-08T02:29:01.015Z"
     },
     {
       "id": "265682",
@@ -3717,7 +4451,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:43.584Z"
+      "scrapedAt": "2026-12-08T02:29:03.445Z"
     },
     {
       "id": "265681",
@@ -3810,7 +4544,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:45.392Z"
+      "scrapedAt": "2026-12-08T02:29:06.109Z"
     },
     {
       "id": "265680",
@@ -3903,7 +4637,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:47.477Z"
+      "scrapedAt": "2026-12-08T02:29:08.545Z"
     },
     {
       "id": "264813",
@@ -3996,7 +4730,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:49.359Z"
+      "scrapedAt": "2026-12-08T02:29:10.981Z"
     },
     {
       "id": "265656",
@@ -4089,7 +4823,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:51.361Z"
+      "scrapedAt": "2026-12-08T02:29:13.630Z"
     },
     {
       "id": "265655",
@@ -4182,7 +4916,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:53.172Z"
+      "scrapedAt": "2026-12-08T02:29:16.085Z"
     },
     {
       "id": "265653",
@@ -4275,751 +5009,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-07T08:47:54.923Z"
-    },
-    {
-      "id": "265654",
-      "title": "مسلسل Ultimate Spider-Man الموسم الثالث الحلقة 23 مترجمة",
-      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-23-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcinemaa.here/?p=265654",
-      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/iicBAyyU56hr2pgNA5YCnTIu9tJ-scaled-433x650.jpg",
-      "imdbRating": "7.2",
-      "story": "ينضم بيتر باركر إلى المنتقمين لمواجهة لوكي، ويشكّل فريقًا جديدًا من المحاربين يضم العميل فينوم، والرجل العنكبوت الحديدي، وكا زار، ليخوضوا معركة ضد صواعق تاسك ماستر ويمنعوا جرين جوبلن من سرقة الحمض النووي للرجل العنكبوت.",
-      "details": {
-        "قسم الانمي": [
-          "مسلسلات اجنبي",
-          "مسلسلات انمي"
-        ],
-        "نوع الانمي": [
-          "اكشن",
-          "كرتون",
-          "مغامرة"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "موعد الصدور": [
-          "2014"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-23-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-r4486095tcw4.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/r4486095tcw4.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/5czc6ahq3x9r",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/2ady4",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/da7ekpt053z7",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/7AA95BC3AC369A2",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/eab29018b1270fb993e6cbd1173799b9",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/j0S3",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/4eGz8",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-07T08:47:57.004Z"
-    },
-    {
-      "id": "265652",
-      "title": "مسلسل Ultimate Spider-Man الموسم الثالث الحلقة 22 مترجمة",
-      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-22-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcinemaa.here/?p=265652",
-      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/iicBAyyU56hr2pgNA5YCnTIu9tJ-scaled-433x650.jpg",
-      "imdbRating": "7.2",
-      "story": "ينضم بيتر باركر إلى المنتقمين لمواجهة لوكي، ويشكّل فريقًا جديدًا من المحاربين يضم العميل فينوم، والرجل العنكبوت الحديدي، وكا زار، ليخوضوا معركة ضد صواعق تاسك ماستر ويمنعوا جرين جوبلن من سرقة الحمض النووي للرجل العنكبوت.",
-      "details": {
-        "قسم الانمي": [
-          "مسلسلات اجنبي",
-          "مسلسلات انمي"
-        ],
-        "نوع الانمي": [
-          "اكشن",
-          "كرتون",
-          "مغامرة"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "موعد الصدور": [
-          "2014"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-22-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-64g9h9zf4uw3.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/64g9h9zf4uw3.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/zjzkgnhjopi2",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/2adxZ",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/u1o29ba97tlz",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/9E38C0E9940D4C9",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/7f4a421a7fd0b09ef9b2bca1b8542b4a",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/j0S2",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/4eGz9",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-07T08:47:59.190Z"
-    },
-    {
-      "id": "265650",
-      "title": "مسلسل Ultimate Spider-Man الموسم الثالث الحلقة 21 مترجمة",
-      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-21-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcinemaa.here/?p=265650",
-      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/iicBAyyU56hr2pgNA5YCnTIu9tJ-scaled-433x650.jpg",
-      "imdbRating": "7.2",
-      "story": "ينضم بيتر باركر إلى المنتقمين لمواجهة لوكي، ويشكّل فريقًا جديدًا من المحاربين يضم العميل فينوم، والرجل العنكبوت الحديدي، وكا زار، ليخوضوا معركة ضد صواعق تاسك ماستر ويمنعوا جرين جوبلن من سرقة الحمض النووي للرجل العنكبوت.",
-      "details": {
-        "قسم الانمي": [
-          "مسلسلات اجنبي",
-          "مسلسلات انمي"
-        ],
-        "نوع الانمي": [
-          "اكشن",
-          "كرتون",
-          "مغامرة"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "موعد الصدور": [
-          "2014"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-21-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-e89i6ckyxtp9.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/e89i6ckyxtp9.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/s6uk1aqcse2c",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/2adxY",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/wjk6ijmwecg2",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/FA9F267526B341F",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/6e0836653d23713350d881e2e59baa88",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/j0S1",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/4eGz5",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-07T08:48:01.117Z"
-    },
-    {
-      "id": "265649",
-      "title": "مسلسل Ultimate Spider-Man الموسم الثالث الحلقة 20 مترجمة",
-      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-20-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcinemaa.here/?p=265649",
-      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/iicBAyyU56hr2pgNA5YCnTIu9tJ-scaled-433x650.jpg",
-      "imdbRating": "7.2",
-      "story": "ينضم بيتر باركر إلى المنتقمين لمواجهة لوكي، ويشكّل فريقًا جديدًا من المحاربين يضم العميل فينوم، والرجل العنكبوت الحديدي، وكا زار، ليخوضوا معركة ضد صواعق تاسك ماستر ويمنعوا جرين جوبلن من سرقة الحمض النووي للرجل العنكبوت.",
-      "details": {
-        "قسم الانمي": [
-          "مسلسلات اجنبي",
-          "مسلسلات انمي"
-        ],
-        "نوع الانمي": [
-          "اكشن",
-          "كرتون",
-          "مغامرة"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "موعد الصدور": [
-          "2014"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-20-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-ccmdeju6rl7e.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/ccmdeju6rl7e.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/c2sp8s00pvpn",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/2ady2",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/6xgf3n4dl27r",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/002BD4BF600CA8F",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/f7d4b2de7c270e9b0c28d27e39aa968b",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/j0S0",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/4eGz4",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-07T08:48:03.050Z"
-    },
-    {
-      "id": "265648",
-      "title": "مسلسل Ultimate Spider-Man الموسم الثالث الحلقة 19 مترجمة",
-      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-19-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcinemaa.here/?p=265648",
-      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/iicBAyyU56hr2pgNA5YCnTIu9tJ-scaled-433x650.jpg",
-      "imdbRating": "7.2",
-      "story": "ينضم بيتر باركر إلى المنتقمين لمواجهة لوكي، ويشكّل فريقًا جديدًا من المحاربين يضم العميل فينوم، والرجل العنكبوت الحديدي، وكا زار، ليخوضوا معركة ضد صواعق تاسك ماستر ويمنعوا جرين جوبلن من سرقة الحمض النووي للرجل العنكبوت.",
-      "details": {
-        "قسم الانمي": [
-          "مسلسلات اجنبي",
-          "مسلسلات انمي"
-        ],
-        "نوع الانمي": [
-          "اكشن",
-          "كرتون",
-          "مغامرة"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "موعد الصدور": [
-          "2014"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-19-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-xiuq4m157jw3.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/xiuq4m157jw3.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/9frvd32weqzs",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/2adxW",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/5xk4yk0xl9tk",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/F3559F32E541F22",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/725599ba6952d37242b1ab2a61d62d63",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/j0RZ",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/4eGz2",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-07T08:48:04.823Z"
-    },
-    {
-      "id": "265647",
-      "title": "مسلسل Ultimate Spider-Man الموسم الثالث الحلقة 18 مترجمة",
-      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-18-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcinemaa.here/?p=265647",
-      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/iicBAyyU56hr2pgNA5YCnTIu9tJ-scaled-433x650.jpg",
-      "imdbRating": "7.2",
-      "story": "ينضم بيتر باركر إلى المنتقمين لمواجهة لوكي، ويشكّل فريقًا جديدًا من المحاربين يضم العميل فينوم، والرجل العنكبوت الحديدي، وكا زار، ليخوضوا معركة ضد صواعق تاسك ماستر ويمنعوا جرين جوبلن من سرقة الحمض النووي للرجل العنكبوت.",
-      "details": {
-        "قسم الانمي": [
-          "مسلسلات اجنبي",
-          "مسلسلات انمي"
-        ],
-        "نوع الانمي": [
-          "اكشن",
-          "كرتون",
-          "مغامرة"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "موعد الصدور": [
-          "2014"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-18-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-dyvolhvov76o.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/dyvolhvov76o.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/jydqpd0ysw5l",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/2adxX",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/z70jjauxiqq0",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/482B39231A3FFB7",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/1598bbd1476464f39d8ec49e9249dacf",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/j0RY",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/4eGz0",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-07T08:48:06.882Z"
-    },
-    {
-      "id": "265646",
-      "title": "مسلسل Ultimate Spider-Man الموسم الثالث الحلقة 17 مترجمة",
-      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-17-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcinemaa.here/?p=265646",
-      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/iicBAyyU56hr2pgNA5YCnTIu9tJ-scaled-433x650.jpg",
-      "imdbRating": "7.2",
-      "story": "ينضم بيتر باركر إلى المنتقمين لمواجهة لوكي، ويشكّل فريقًا جديدًا من المحاربين يضم العميل فينوم، والرجل العنكبوت الحديدي، وكا زار، ليخوضوا معركة ضد صواعق تاسك ماستر ويمنعوا جرين جوبلن من سرقة الحمض النووي للرجل العنكبوت.",
-      "details": {
-        "قسم الانمي": [
-          "مسلسلات اجنبي",
-          "مسلسلات انمي"
-        ],
-        "نوع الانمي": [
-          "اكشن",
-          "كرتون",
-          "مغامرة"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "موعد الصدور": [
-          "2014"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-17-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-ailmj2a7504o.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/ailmj2a7504o.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/h0oebyg5qoxp",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/2adxV",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/e6n8tacre58h",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/847EC937D20165E",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/c5f88beb336c3598ac1153e8ba03da8c",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/j0RX",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/4eGz6",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-07T08:48:08.704Z"
-    },
-    {
-      "id": "265645",
-      "title": "مسلسل Ultimate Spider-Man الموسم الثالث الحلقة 16 مترجمة",
-      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-16-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcinemaa.here/?p=265645",
-      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/iicBAyyU56hr2pgNA5YCnTIu9tJ-scaled-433x650.jpg",
-      "imdbRating": "7.2",
-      "story": "ينضم بيتر باركر إلى المنتقمين لمواجهة لوكي، ويشكّل فريقًا جديدًا من المحاربين يضم العميل فينوم، والرجل العنكبوت الحديدي، وكا زار، ليخوضوا معركة ضد صواعق تاسك ماستر ويمنعوا جرين جوبلن من سرقة الحمض النووي للرجل العنكبوت.",
-      "details": {
-        "قسم الانمي": [
-          "مسلسلات اجنبي",
-          "مسلسلات انمي"
-        ],
-        "نوع الانمي": [
-          "اكشن",
-          "كرتون",
-          "مغامرة"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "موعد الصدور": [
-          "2014"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-ultimate-spider-man-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-16-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-x6z2yskv10l0.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/x6z2yskv10l0.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/1n1m21e0lckp",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/2ady1",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/bolafr18u28a",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/1788AB91C4FCDBE",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/88aaa0020b91b135edb15ba3b7ceebfb",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/j0RW",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/4UE1i",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-07T08:48:10.598Z"
+      "scrapedAt": "2026-12-08T02:29:18.518Z"
     }
   ]
 }
