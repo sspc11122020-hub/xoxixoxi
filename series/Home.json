@@ -2,8 +2,553 @@
   "fileName": "Home.json",
   "description": "مسلسلات الصفحة الأولى مع روابط البث المباشر m3u8 المستخرجة من الشبكة",
   "totalSeries": 54,
-  "lastUpdated": "2026-12-08T23:01:19.928Z",
+  "lastUpdated": "2026-12-09T09:19:24.613Z",
   "series": [
+    {
+      "id": "266182",
+      "title": "مسلسل Where’s Wanda الموسم الثاني الحلقة 8 والاخيرة مترجمة",
+      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-wheres-wanda-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-8-%d9%88%d8%a7%d9%84%d8%a7%d8%ae%d9%8a%d8%b1%d8%a9-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcinemaa.here/?p=266182",
+      "image": "https://topcinemaa.here/wp-content/uploads/2026/10/_640x_7e1a85eb541cc35a62381dd0bb3bd2b70bd6c42bec744b52e4470ea0d90e35d7-433x650.jpg",
+      "imdbRating": "6.5",
+      "story": "في الموسم الثاني، بينما تعتقد عائلة (كلات) أن حياتها عادت إلى طبيعتها بعد إنقاذ ابنتها (واندا)، يُعثر على (واندا) في موقع الجريمة، وهي تقف بجوار جثة في كواليس أحد الملاهي، ويتم اقتيادها إلى السجن، مما يدفع والديها اليائسين، (كارلوتا) و(ديدو كلات)، إلى وضع خطة جديدة.",
+      "details": {
+        "قسم المسلسل": [
+          "مسلسلات اجنبي"
+        ],
+        "نوع المسلسل": [
+          "جريمة",
+          "دراما",
+          "كوميدي"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2026"
+        ],
+        "دولة المسلسل": [
+          "ألمانيا"
+        ],
+        "المخرجين": [
+          "Christian Ditter",
+          "Christoph Klnker",
+          "Tobi Baumann"
+        ],
+        "بطولة": [
+          "Aaron Maldonado-Morales",
+          "Anton Dreger",
+          "Axel Stein",
+          "Benito Bause"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-wheres-wanda-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-8-%d9%88%d8%a7%d9%84%d8%a7%d8%ae%d9%8a%d8%b1%d8%a9-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-x8oxvqe3ic89.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/x8oxvqe3ic89.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/b41g91e6nryg",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/1uirw",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/0ep9r3na46u4",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/0F113506490ACD2",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1fichier.com/?40npvn72togs1hkd34lj",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/11b3606afa3073d7048d1ebceb541c2b",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/ePe2",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/4UGIf",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-09T09:17:43.050Z"
+    },
+    {
+      "id": "266219",
+      "title": "مسلسل Stick الموسم الثاني الحلقة 7 مترجمة",
+      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-stick-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-7-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcinemaa.here/?p=266219",
+      "image": "https://topcinemaa.here/wp-content/uploads/2026/11/_640x_ba4ab31b668ebdd7d39081d50f58e20d00fb985001ff3a742e07af928c71c1e8-366x650.jpg",
+      "imdbRating": "7.2",
+      "story": "في الموسم الثاني، يسعى (سانتي) لتحقيق حلمه، بينما يتساءل (برايس) عما يمكنه تحقيقه. وبتشجيع من منافسه السابق (كلارك روس)، يقرر (برايس) خوض تحدٍ غير متوقع، فيراهن على نفسه ويبدأ رحلة العودة إلى الملاعب، طامحًا إلى أن يصبح أكبر لاعب جولف سنًا يفوز ببطولة كبرى.",
+      "details": {
+        "قسم المسلسل": [
+          "مسلسلات اجنبي"
+        ],
+        "نوع المسلسل": [
+          "رياضي",
+          "كوميدي"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2026"
+        ],
+        "دولة المسلسل": [
+          "الولايات المتحدة الامريكية"
+        ],
+        "بطولة": [
+          "Aaron Douglas",
+          "Alaska Leigh",
+          "Andrea More",
+          "Cesare Scarpone"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-stick-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-7-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-89ojxys8crkr.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/89ojxys8crkr.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/s8a19ggs4mt9",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/1uipv",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/0paor0jxca7j",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/2B583378D7D093F",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1fichier.com/?x37pj6hbrzmc7bwhseqj",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/b4a5a2364e42fa322437b49fae3d24a1",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/j1n3",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/2SOle",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-09T09:17:44.968Z"
+    },
+    {
+      "id": "266217",
+      "title": "مسلسل Bad Monkey الموسم الثاني الحلقة 2 مترجمة",
+      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-bad-monkey-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-2-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcinemaa.here/?p=266217",
+      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/_640x_0374444c5a275f6581716a58d4a0d7f2094b54c14fd2812fa8734a988e8d8b2b-428x650.jpg",
+      "imdbRating": null,
+      "story": "في الموسم الثاني، يعود (أندرو يانسي) في مغامرة جديدة تمامًا عندما يشهد جريمة قتل لأبرز أخصائي جنائي في فلوريدا، مما يدفعه للتعاون مع مدعية عامة طموحة ومحاسب جنائي صارم لحل القضية واستعادة شارته الشرطية.",
+      "details": {
+        "قسم المسلسل": [
+          "مسلسلات اجنبي"
+        ],
+        "نوع المسلسل": [
+          "دراما"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2026"
+        ],
+        "المخرجين": [
+          "Colin Bucksey",
+          "Erica Dunton",
+          "Liz Friedlander"
+        ],
+        "بطولة": [
+          "Alex Moffat",
+          "Charlotte Lawrence",
+          "Crystal the Monkey",
+          "David St Louis"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-bad-monkey-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-2-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-7lytfg7shpxg.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/7lytfg7shpxg.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/ol97k8yikgtx",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/1uipr",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/ojyxsrtfqft4",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/BA059A43FAA7C29",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1fichier.com/?6q6i3d0gg3zo0dcdfmdr",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/7392b8628ca244829f405164375d41e8",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/j1n2",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/2SOlb",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-09T09:17:47.121Z"
+    },
+    {
+      "id": "266215",
+      "title": "مسلسل Maxton Hall: The World Between Us الموسم الثالث الحلقة 2 مترجمة",
+      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-maxton-hall-the-world-between-us-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-2-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcinemaa.here/?p=266215",
+      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/_640x_f55bcfde0e642fcc97f5340e48c377fed7e390870e87a700bbf6f4afe163a0e2-366x650.jpg",
+      "imdbRating": "7.5",
+      "story": "يدور الموسم الثالث حول روبي بيل التي تواجه خطر خسارة حلمها بدخول جامعة أكسفورد بعد إيقافها عن الدراسة بسبب فضيحة صور مسرّبة تجمعها بالأستاذ سوتون، وتتجه أصابع الاتهام نحو جيمس بوفورت.",
+      "details": {
+        "قسم المسلسل": [
+          "مسلسلات اجنبي"
+        ],
+        "نوع المسلسل": [
+          "دراما",
+          "رومانسي"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2026"
+        ],
+        "دولة المسلسل": [
+          "ألمانيا"
+        ],
+        "المخرجين": [
+          "Martin Schreier",
+          "Tarek Roehlinger"
+        ],
+        "بطولة": [
+          "Andrea Guo",
+          "Ben Felipe",
+          "Clelia Sarto",
+          "Cosima Leonie Wiesend"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-maxton-hall-the-world-between-us-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-2-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-jz69aztj7bxe.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/jz69aztj7bxe.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/d2wevocga08q",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/2Qdil",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/p5mfn2pg1xts",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/B22732DFEBE95EC",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1fichier.com/?hussryfh2l2343jfj5z3",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/66372b4e6a307beaf3c0ac34177e121e",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/ndvG",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/4eJ6u",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-09T09:17:48.985Z"
+    },
+    {
+      "id": "266195",
+      "title": "مسلسل Maxton Hall: The World Between Us الموسم الثالث الحلقة 1 مترجمة",
+      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-maxton-hall-the-world-between-us-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-1-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcinemaa.here/?p=266195",
+      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/_640x_f55bcfde0e642fcc97f5340e48c377fed7e390870e87a700bbf6f4afe163a0e2-366x650.jpg",
+      "imdbRating": "7.5",
+      "story": "يدور الموسم الثالث حول روبي بيل التي تواجه خطر خسارة حلمها بدخول جامعة أكسفورد بعد إيقافها عن الدراسة بسبب فضيحة صور مسرّبة تجمعها بالأستاذ سوتون، وتتجه أصابع الاتهام نحو جيمس بوفورت.",
+      "details": {
+        "قسم المسلسل": [
+          "مسلسلات اجنبي"
+        ],
+        "نوع المسلسل": [
+          "دراما",
+          "رومانسي"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2026"
+        ],
+        "دولة المسلسل": [
+          "ألمانيا"
+        ],
+        "المخرجين": [
+          "Martin Schreier",
+          "Tarek Roehlinger"
+        ],
+        "بطولة": [
+          "Andrea Guo",
+          "Ben Felipe",
+          "Clelia Sarto",
+          "Cosima Leonie Wiesend"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-maxton-hall-the-world-between-us-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-1-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-5p2o5g4rcrj9.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/5p2o5g4rcrj9.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/y856tq8988ss",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/2Qdik",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/2999cp1mhkys",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/1E45405346DD5C4",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1fichier.com/?fq20ni3a2ac7u41pt6ag",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/f677980cb6d2ac670184a5ea0b00ac4b",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/j1mD",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/4eJ6s",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-09T09:17:50.835Z"
+    },
     {
       "id": "48239",
       "title": "مسلسل Dickinson الموسم الثالث الحلقة 10 والاخيرة مترجمة",
@@ -115,7 +660,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:31.447Z"
+      "scrapedAt": "2026-12-09T09:17:52.725Z"
     },
     {
       "id": "48224",
@@ -228,7 +773,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:33.659Z"
+      "scrapedAt": "2026-12-09T09:17:54.587Z"
     },
     {
       "id": "48223",
@@ -341,7 +886,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:35.772Z"
+      "scrapedAt": "2026-12-09T09:17:56.457Z"
     },
     {
       "id": "48222",
@@ -454,7 +999,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:37.844Z"
+      "scrapedAt": "2026-12-09T09:17:58.348Z"
     },
     {
       "id": "48221",
@@ -567,7 +1112,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:39.919Z"
+      "scrapedAt": "2026-12-09T09:18:00.216Z"
     },
     {
       "id": "48220",
@@ -680,7 +1225,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:41.984Z"
+      "scrapedAt": "2026-12-09T09:18:02.499Z"
     },
     {
       "id": "48219",
@@ -793,7 +1338,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:43.910Z"
+      "scrapedAt": "2026-12-09T09:18:04.342Z"
     },
     {
       "id": "48218",
@@ -906,7 +1451,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:45.990Z"
+      "scrapedAt": "2026-12-09T09:18:06.167Z"
     },
     {
       "id": "48217",
@@ -1019,7 +1564,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:47.911Z"
+      "scrapedAt": "2026-12-09T09:18:08.026Z"
     },
     {
       "id": "48176",
@@ -1132,7 +1677,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:49.873Z"
+      "scrapedAt": "2026-12-09T09:18:09.891Z"
     },
     {
       "id": "48198",
@@ -1245,7 +1790,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:51.997Z"
+      "scrapedAt": "2026-12-09T09:18:11.735Z"
     },
     {
       "id": "48197",
@@ -1358,7 +1903,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:53.919Z"
+      "scrapedAt": "2026-12-09T09:18:13.603Z"
     },
     {
       "id": "48196",
@@ -1471,7 +2016,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:55.998Z"
+      "scrapedAt": "2026-12-09T09:18:15.466Z"
     },
     {
       "id": "48195",
@@ -1584,7 +2129,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:57.928Z"
+      "scrapedAt": "2026-12-09T09:18:17.329Z"
     },
     {
       "id": "48194",
@@ -1697,7 +2242,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T22:59:59.871Z"
+      "scrapedAt": "2026-12-09T09:18:19.214Z"
     },
     {
       "id": "48193",
@@ -1810,7 +2355,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:01.952Z"
+      "scrapedAt": "2026-12-09T09:18:21.361Z"
     },
     {
       "id": "48192",
@@ -1923,7 +2468,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:04.392Z"
+      "scrapedAt": "2026-12-09T09:18:23.240Z"
     },
     {
       "id": "48191",
@@ -2036,7 +2581,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:06.398Z"
+      "scrapedAt": "2026-12-09T09:18:25.105Z"
     },
     {
       "id": "48190",
@@ -2149,7 +2694,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:08.432Z"
+      "scrapedAt": "2026-12-09T09:18:26.952Z"
     },
     {
       "id": "48175",
@@ -2262,7 +2807,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:10.429Z"
+      "scrapedAt": "2026-12-09T09:18:28.843Z"
     },
     {
       "id": "48189",
@@ -2375,7 +2920,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:12.447Z"
+      "scrapedAt": "2026-12-09T09:18:30.715Z"
     },
     {
       "id": "48188",
@@ -2488,7 +3033,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:14.456Z"
+      "scrapedAt": "2026-12-09T09:18:32.581Z"
     },
     {
       "id": "48187",
@@ -2601,7 +3146,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:16.436Z"
+      "scrapedAt": "2026-12-09T09:18:34.451Z"
     },
     {
       "id": "48186",
@@ -2714,7 +3259,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:18.420Z"
+      "scrapedAt": "2026-12-09T09:18:36.302Z"
     },
     {
       "id": "48185",
@@ -2827,7 +3372,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:20.282Z"
+      "scrapedAt": "2026-12-09T09:18:38.172Z"
     },
     {
       "id": "48184",
@@ -2940,7 +3485,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:22.236Z"
+      "scrapedAt": "2026-12-09T09:18:40.024Z"
     },
     {
       "id": "48183",
@@ -3053,7 +3598,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:24.190Z"
+      "scrapedAt": "2026-12-09T09:18:41.795Z"
     },
     {
       "id": "48182",
@@ -3166,7 +3711,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:26.158Z"
+      "scrapedAt": "2026-12-09T09:18:43.646Z"
     },
     {
       "id": "48181",
@@ -3279,7 +3824,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:28.152Z"
+      "scrapedAt": "2026-12-09T09:18:45.509Z"
     },
     {
       "id": "48172",
@@ -3392,7 +3937,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:30.133Z"
+      "scrapedAt": "2026-12-09T09:18:47.357Z"
     },
     {
       "id": "263747",
@@ -3488,7 +4033,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:32.455Z"
+      "scrapedAt": "2026-12-09T09:18:49.219Z"
     },
     {
       "id": "263746",
@@ -3584,7 +4129,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:34.478Z"
+      "scrapedAt": "2026-12-09T09:18:51.090Z"
     },
     {
       "id": "263745",
@@ -3680,7 +4225,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:36.450Z"
+      "scrapedAt": "2026-12-09T09:18:52.949Z"
     },
     {
       "id": "263744",
@@ -3776,7 +4321,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:38.471Z"
+      "scrapedAt": "2026-12-09T09:18:54.820Z"
     },
     {
       "id": "266100",
@@ -3888,7 +4433,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:40.461Z"
+      "scrapedAt": "2026-12-09T09:18:57.050Z"
     },
     {
       "id": "266097",
@@ -4000,7 +4545,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:42.430Z"
+      "scrapedAt": "2026-12-09T09:18:58.906Z"
     },
     {
       "id": "266064",
@@ -4103,7 +4648,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:44.445Z"
+      "scrapedAt": "2026-12-09T09:19:00.757Z"
     },
     {
       "id": "266063",
@@ -4215,7 +4760,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:46.413Z"
+      "scrapedAt": "2026-12-09T09:19:02.610Z"
     },
     {
       "id": "266065",
@@ -4319,7 +4864,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:48.396Z"
+      "scrapedAt": "2026-12-09T09:19:04.785Z"
     },
     {
       "id": "265999",
@@ -4419,7 +4964,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:50.419Z"
+      "scrapedAt": "2026-12-09T09:19:06.554Z"
     },
     {
       "id": "216932",
@@ -4521,7 +5066,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:52.433Z"
+      "scrapedAt": "2026-12-09T09:19:08.514Z"
     },
     {
       "id": "265900",
@@ -4619,7 +5164,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:54.462Z"
+      "scrapedAt": "2026-12-09T09:19:10.292Z"
     },
     {
       "id": "265899",
@@ -4717,7 +5262,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:56.430Z"
+      "scrapedAt": "2026-12-09T09:19:12.132Z"
     },
     {
       "id": "265889",
@@ -4818,7 +5363,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:00:58.443Z"
+      "scrapedAt": "2026-12-09T09:19:13.993Z"
     },
     {
       "id": "265734",
@@ -4917,7 +5462,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:01:00.404Z"
+      "scrapedAt": "2026-12-09T09:19:15.870Z"
     },
     {
       "id": "265736",
@@ -5021,7 +5566,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:01:02.368Z"
+      "scrapedAt": "2026-12-09T09:19:17.719Z"
     },
     {
       "id": "265849",
@@ -5123,7 +5668,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:01:04.380Z"
+      "scrapedAt": "2026-12-09T09:19:19.709Z"
     },
     {
       "id": "265848",
@@ -5225,7 +5770,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:01:06.330Z"
+      "scrapedAt": "2026-12-09T09:19:21.673Z"
     },
     {
       "id": "265847",
@@ -5327,535 +5872,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-08T23:01:08.362Z"
-    },
-    {
-      "id": "265846",
-      "title": "مسلسل Zootopia الموسم الاول الحلقة 3 مترجمة",
-      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-zootopia-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-3-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcinemaa.here/?p=265846",
-      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/MV5BOTE0ZTQyZDYtMzc1Zi00NGIwLTg1ZDQtZTc1MWM1NmM1YmYzXkEyXkFqcGc@-scaled-439x650.jpg",
-      "imdbRating": "6.8",
-      "story": "في إطار من المغامرات، يطارد كل من (بوني) و(ستو) قطار زوتوبيا لاستعادة ابنتهما التي تسللت دون علمهما، بينما يكشف السيد (بيج) عن ماضيه الحافل بالمفاجآت في يوم زفاف ابنته.",
-      "details": {
-        "قسم المسلسل": [
-          "مسلسلات اجنبي",
-          "مسلسلات انمي"
-        ],
-        "نوع المسلسل": [
-          "كرتون",
-          "كوميدي",
-          "مغامرة"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "موعد الصدور": [
-          "2022"
-        ],
-        "دولة المسلسل": [
-          "الولايات المتحدة الامريكية"
-        ],
-        "بطولة": [
-          "Alan Tudyk",
-          "Angel Parker",
-          "Bonnie Hunt",
-          "Brittany Morgan"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-zootopia-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-3-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-lknhcet6qbvn.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/lknhcet6qbvn.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/9gs8kwqlmon4",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/1ug6m",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/53asgaxgun96",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/CE88E9E620455A6",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/38d770fa295c6fdc764d0a041da910dd",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/nd1R",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/3yJ7r",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-08T23:01:10.316Z"
-    },
-    {
-      "id": "265845",
-      "title": "مسلسل Zootopia الموسم الاول الحلقة 2 مترجمة",
-      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-zootopia-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-2-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcinemaa.here/?p=265845",
-      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/MV5BOTE0ZTQyZDYtMzc1Zi00NGIwLTg1ZDQtZTc1MWM1NmM1YmYzXkEyXkFqcGc@-scaled-439x650.jpg",
-      "imdbRating": "6.8",
-      "story": "في إطار من المغامرات، يطارد كل من (بوني) و(ستو) قطار زوتوبيا لاستعادة ابنتهما التي تسللت دون علمهما، بينما يكشف السيد (بيج) عن ماضيه الحافل بالمفاجآت في يوم زفاف ابنته.",
-      "details": {
-        "قسم المسلسل": [
-          "مسلسلات اجنبي",
-          "مسلسلات انمي"
-        ],
-        "نوع المسلسل": [
-          "كرتون",
-          "كوميدي",
-          "مغامرة"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "موعد الصدور": [
-          "2022"
-        ],
-        "دولة المسلسل": [
-          "الولايات المتحدة الامريكية"
-        ],
-        "بطولة": [
-          "Alan Tudyk",
-          "Angel Parker",
-          "Bonnie Hunt",
-          "Brittany Morgan"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-zootopia-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-2-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-fpdh994q3gb8.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/fpdh994q3gb8.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/q1bqmr9grqij",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/1ug6k",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/hctfhgtdvbih",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/1AE01FB43D21B78",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/89b2344cc23c3f72f0f91f48760439ff",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/nd1P",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/3yJ7s",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-08T23:01:12.297Z"
-    },
-    {
-      "id": "264820",
-      "title": "مسلسل Zootopia الموسم الاول الحلقة 1 مترجمة",
-      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-zootopia-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-1-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcinemaa.here/?p=264820",
-      "image": "https://topcinemaa.here/wp-content/uploads/2026/12/MV5BOTE0ZTQyZDYtMzc1Zi00NGIwLTg1ZDQtZTc1MWM1NmM1YmYzXkEyXkFqcGc@-scaled-439x650.jpg",
-      "imdbRating": "6.8",
-      "story": "في إطار من المغامرات، يطارد كل من (بوني) و(ستو) قطار زوتوبيا لاستعادة ابنتهما التي تسللت دون علمهما، بينما يكشف السيد (بيج) عن ماضيه الحافل بالمفاجآت في يوم زفاف ابنته.",
-      "details": {
-        "قسم المسلسل": [
-          "مسلسلات اجنبي",
-          "مسلسلات انمي"
-        ],
-        "نوع المسلسل": [
-          "كرتون",
-          "كوميدي",
-          "مغامرة"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "موعد الصدور": [
-          "2022"
-        ],
-        "دولة المسلسل": [
-          "الولايات المتحدة الامريكية"
-        ],
-        "بطولة": [
-          "Alan Tudyk",
-          "Angel Parker",
-          "Bonnie Hunt",
-          "Brittany Morgan"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-zootopia-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-1-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-a55kixuasy0w.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/a55kixuasy0w.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/wyonr0f3bxje",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/1ug6i",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/pvvf609bvirt",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/7F95AC41DCCAA33",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/e65de54bd37e57f9671de4c5d60e29e3",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/nd1L",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/3yJ7q",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-08T23:01:14.263Z"
-    },
-    {
-      "id": "181517",
-      "title": "مسلسل Maxton Hall: The World Between Us الموسم الثاني الحلقة 6 والاخيرة مترجمة",
-      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-maxton-hall-the-world-between-us-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-6-%d9%88%d8%a7%d9%84%d8%a7%d8%ae%d9%8a%d8%b1%d8%a9-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcinemaa.here/?p=181517",
-      "image": "https://topcinemaa.here/wp-content/uploads/2025/11/MV5BYjZjYThlNWYtNzI3NS00MWE2LWI5NDEtNDAzMTZmYTdjNzc3XkEyXkFqcGc@._V1_-520x650.jpg",
-      "imdbRating": null,
-      "story": "تقود الصدفة بالطالبة (روبي) لاكتشاف سر خطير في ردهة ماكستون، وبينما يحاول المليونير المتعجرف (جيمس) شراء صمتها، تنشأ علاقة حب غير متوقعة بينهما.",
-      "details": {
-        "قسم المسلسل": [
-          "مسلسلات اجنبي"
-        ],
-        "نوع المسلسل": [
-          "دراما",
-          "رومانسي"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "توقيت الحلقة": "45 دقيقة",
-        "موعد الصدور": [
-          "2025"
-        ],
-        "دولة المسلسل": [
-          "ألمانيا"
-        ],
-        "المخرجين": [
-          "Martin Schreier",
-          "Tarek Roehlinger"
-        ],
-        "بطولة": [
-          "Andrea Guo",
-          "Ben Felipe",
-          "Clelia Sarto",
-          "Damian Hardung"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-maxton-hall-the-world-between-us-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-6-%d9%88%d8%a7%d9%84%d8%a7%d8%ae%d9%8a%d8%b1%d8%a9-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-96yriwu53b7s.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/96yriwu53b7s.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/tti4ghovcfef",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/2af3j",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/h0wuw0xd3szv",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/6F3DC9EB94C2BE4",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1fichier.com/?djntmytt3j35vunfaukf",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/177d5397d7f9e6f61382bee51983d505",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/j1dt",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/2SNi5",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-08T23:01:16.922Z"
-    },
-    {
-      "id": "181516",
-      "title": "مسلسل Maxton Hall: The World Between Us الموسم الثاني الحلقة 5 مترجمة",
-      "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-maxton-hall-the-world-between-us-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-5-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcinemaa.here/?p=181516",
-      "image": "https://topcinemaa.here/wp-content/uploads/2025/11/MV5BYjZjYThlNWYtNzI3NS00MWE2LWI5NDEtNDAzMTZmYTdjNzc3XkEyXkFqcGc@._V1_-520x650.jpg",
-      "imdbRating": null,
-      "story": "تقود الصدفة بالطالبة (روبي) لاكتشاف سر خطير في ردهة ماكستون، وبينما يحاول المليونير المتعجرف (جيمس) شراء صمتها، تنشأ علاقة حب غير متوقعة بينهما.",
-      "details": {
-        "قسم المسلسل": [
-          "مسلسلات اجنبي"
-        ],
-        "نوع المسلسل": [
-          "دراما",
-          "رومانسي"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "توقيت الحلقة": "45 دقيقة",
-        "موعد الصدور": [
-          "2025"
-        ],
-        "دولة المسلسل": [
-          "ألمانيا"
-        ],
-        "المخرجين": [
-          "Martin Schreier",
-          "Tarek Roehlinger"
-        ],
-        "بطولة": [
-          "Andrea Guo",
-          "Ben Felipe",
-          "Clelia Sarto",
-          "Damian Hardung"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcinemaa.here/%d9%85%d8%b3%d9%84%d8%b3%d9%84-maxton-hall-the-world-between-us-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-5-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-9ufhesidjbe2.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/9ufhesidjbe2.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/028ax9mmih0i",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/2af3i",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/ynu2r47fgxvx",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/FE26251ABD60963",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1fichier.com/?b1iaw5ow2v319kv4bnqf",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/9db4b5648fc79fc27a95edbcef05d524",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/j1ds",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/2SNi3",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-08T23:01:18.928Z"
+      "scrapedAt": "2026-12-09T09:19:23.613Z"
     }
   ]
 }
