@@ -2,8 +2,104 @@
   "fileName": "Home.json",
   "description": "مسلسلات أنمي الصفحة الأولى حية من الشبكة",
   "totalSeries": 54,
-  "lastUpdated": "2026-12-16T21:20:42.151Z",
+  "lastUpdated": "2026-12-17T06:25:25.831Z",
   "series": [
+    {
+      "id": "268274",
+      "title": "انمي Gensou Suikoden الحلقة 11 مترجمة",
+      "url": "https://topcineema.com/%d8%a7%d9%86%d9%85%d9%8a-gensou-suikoden-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-11-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcineema.com/?p=268274",
+      "image": "https://topcineema.com/wp-content/uploads/2026/10/MV5BNmMxNWI2NWUtMWVlYS00YTBkLWI3NTEtYWY5NGZkNTFiNmI4XkEyXkFqcGc@._V1_FMjpg_UX439_.jpg",
+      "imdbRating": "7.9",
+      "story": "بطل القصة وصديقه “جوي”، وهما عضوان في فرقة شباب “يونيكورن” التي شاركت في صراع حدودي طويل بين مملكة “هايلاند” ومدن “جوستاون”. وبعد أشهر من توقيع اتفاق هدنة أنهى القتال مؤقتًا، يبدو أن السلام قد عاد أخيرًا، لكن خلف هذا الهدوء تظل نيران حرب جديدة مشتعلة، مهددة بإعادة الصراع من جديد.",
+      "details": {
+        "قسم الانمي": [
+          "مسلسلات انمي"
+        ],
+        "نوع الانمي": [
+          "كرتون"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2026"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcineema.com/%d8%a7%d9%86%d9%85%d9%8a-gensou-suikoden-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-11-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-r7jm5bfwzcfu.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/r7jm5bfwzcfu.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/3poflmd0sddi",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://okstream.online/d//hesjc3tkatt8.html",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/2aj3y",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/tvaz04sozlla",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/F43844470739D93",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/cbdc3602390d1198fb3a8a78512182f1",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://koramaup.com/nerH",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/4eN9c",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-17T06:23:21.582Z"
+    },
     {
       "id": "268133",
       "title": "انمي Kikansha no Mahou wa Tokubetsu desu الموسم الثاني الحلقة 11 مترجمة",
@@ -100,7 +196,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:18:55.056Z"
+      "scrapedAt": "2026-12-17T06:23:23.960Z"
     },
     {
       "id": "268131",
@@ -198,7 +294,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:18:57.220Z"
+      "scrapedAt": "2026-12-17T06:23:26.419Z"
     },
     {
       "id": "268086",
@@ -296,7 +392,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:18:59.304Z"
+      "scrapedAt": "2026-12-17T06:23:28.947Z"
     },
     {
       "id": "268082",
@@ -394,7 +490,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:01.253Z"
+      "scrapedAt": "2026-12-17T06:23:31.294Z"
     },
     {
       "id": "268078",
@@ -492,7 +588,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:03.288Z"
+      "scrapedAt": "2026-12-17T06:23:33.813Z"
     },
     {
       "id": "268076",
@@ -589,7 +685,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:05.212Z"
+      "scrapedAt": "2026-12-17T06:23:35.869Z"
     },
     {
       "id": "268074",
@@ -687,7 +783,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:07.132Z"
+      "scrapedAt": "2026-12-17T06:23:37.865Z"
     },
     {
       "id": "268035",
@@ -785,7 +881,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:09.023Z"
+      "scrapedAt": "2026-12-17T06:23:39.892Z"
     },
     {
       "id": "267952",
@@ -890,7 +986,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:11.062Z"
+      "scrapedAt": "2026-12-17T06:23:42.133Z"
     },
     {
       "id": "267951",
@@ -995,7 +1091,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:13.084Z"
+      "scrapedAt": "2026-12-17T06:23:44.232Z"
     },
     {
       "id": "267950",
@@ -1100,7 +1196,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:15.259Z"
+      "scrapedAt": "2026-12-17T06:23:46.788Z"
     },
     {
       "id": "267949",
@@ -1205,7 +1301,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:17.289Z"
+      "scrapedAt": "2026-12-17T06:23:49.129Z"
     },
     {
       "id": "267948",
@@ -1310,7 +1406,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:19.190Z"
+      "scrapedAt": "2026-12-17T06:23:51.678Z"
     },
     {
       "id": "267927",
@@ -1415,7 +1511,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:21.077Z"
+      "scrapedAt": "2026-12-17T06:23:53.998Z"
     },
     {
       "id": "267926",
@@ -1520,7 +1616,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:23.012Z"
+      "scrapedAt": "2026-12-17T06:23:56.566Z"
     },
     {
       "id": "267925",
@@ -1625,7 +1721,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:25.213Z"
+      "scrapedAt": "2026-12-17T06:23:58.896Z"
     },
     {
       "id": "267924",
@@ -1730,7 +1826,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:27.237Z"
+      "scrapedAt": "2026-12-17T06:24:01.390Z"
     },
     {
       "id": "267923",
@@ -1835,7 +1931,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:29.138Z"
+      "scrapedAt": "2026-12-17T06:24:03.715Z"
     },
     {
       "id": "267922",
@@ -1940,7 +2036,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:31.394Z"
+      "scrapedAt": "2026-12-17T06:24:06.210Z"
     },
     {
       "id": "267921",
@@ -2045,7 +2141,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:33.378Z"
+      "scrapedAt": "2026-12-17T06:24:08.531Z"
     },
     {
       "id": "267920",
@@ -2150,7 +2246,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:35.589Z"
+      "scrapedAt": "2026-12-17T06:24:10.847Z"
     },
     {
       "id": "267919",
@@ -2255,7 +2351,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:37.738Z"
+      "scrapedAt": "2026-12-17T06:24:13.170Z"
     },
     {
       "id": "267918",
@@ -2360,7 +2456,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:40.049Z"
+      "scrapedAt": "2026-12-17T06:24:15.746Z"
     },
     {
       "id": "267916",
@@ -2465,7 +2561,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:42.173Z"
+      "scrapedAt": "2026-12-17T06:24:17.981Z"
     },
     {
       "id": "267915",
@@ -2570,7 +2666,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:44.349Z"
+      "scrapedAt": "2026-12-17T06:24:20.320Z"
     },
     {
       "id": "267914",
@@ -2675,7 +2771,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:46.093Z"
+      "scrapedAt": "2026-12-17T06:24:22.645Z"
     },
     {
       "id": "267913",
@@ -2780,7 +2876,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:47.844Z"
+      "scrapedAt": "2026-12-17T06:24:24.956Z"
     },
     {
       "id": "267912",
@@ -2885,7 +2981,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:49.578Z"
+      "scrapedAt": "2026-12-17T06:24:27.373Z"
     },
     {
       "id": "267911",
@@ -2990,7 +3086,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:51.328Z"
+      "scrapedAt": "2026-12-17T06:24:29.881Z"
     },
     {
       "id": "267910",
@@ -3095,7 +3191,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:53.078Z"
+      "scrapedAt": "2026-12-17T06:24:32.517Z"
     },
     {
       "id": "267909",
@@ -3200,7 +3296,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:54.826Z"
+      "scrapedAt": "2026-12-17T06:24:34.916Z"
     },
     {
       "id": "267908",
@@ -3305,7 +3401,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:57.113Z"
+      "scrapedAt": "2026-12-17T06:24:37.232Z"
     },
     {
       "id": "267907",
@@ -3410,7 +3506,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:19:59.013Z"
+      "scrapedAt": "2026-12-17T06:24:39.549Z"
     },
     {
       "id": "267522",
@@ -3515,7 +3611,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:00.916Z"
+      "scrapedAt": "2026-12-17T06:24:41.916Z"
     },
     {
       "id": "267815",
@@ -3619,7 +3715,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:03.329Z"
+      "scrapedAt": "2026-12-17T06:24:43.984Z"
     },
     {
       "id": "267824",
@@ -3723,7 +3819,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:05.267Z"
+      "scrapedAt": "2026-12-17T06:24:45.974Z"
     },
     {
       "id": "267827",
@@ -3826,7 +3922,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:07.550Z"
+      "scrapedAt": "2026-12-17T06:24:48.277Z"
     },
     {
       "id": "267817",
@@ -3929,7 +4025,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:09.576Z"
+      "scrapedAt": "2026-12-17T06:24:50.648Z"
     },
     {
       "id": "267823",
@@ -4033,7 +4129,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:11.633Z"
+      "scrapedAt": "2026-12-17T06:24:53.163Z"
     },
     {
       "id": "267818",
@@ -4137,7 +4233,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:13.507Z"
+      "scrapedAt": "2026-12-17T06:24:55.022Z"
     },
     {
       "id": "267816",
@@ -4240,7 +4336,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:15.249Z"
+      "scrapedAt": "2026-12-17T06:24:57.081Z"
     },
     {
       "id": "267786",
@@ -4345,7 +4441,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:17.216Z"
+      "scrapedAt": "2026-12-17T06:24:59.299Z"
     },
     {
       "id": "267785",
@@ -4450,7 +4546,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:19.202Z"
+      "scrapedAt": "2026-12-17T06:25:01.820Z"
     },
     {
       "id": "267784",
@@ -4555,7 +4651,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:21.453Z"
+      "scrapedAt": "2026-12-17T06:25:04.511Z"
     },
     {
       "id": "267783",
@@ -4660,7 +4756,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:23.464Z"
+      "scrapedAt": "2026-12-17T06:25:06.885Z"
     },
     {
       "id": "267782",
@@ -4765,7 +4861,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:25.377Z"
+      "scrapedAt": "2026-12-17T06:25:09.125Z"
     },
     {
       "id": "267771",
@@ -4870,7 +4966,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:27.262Z"
+      "scrapedAt": "2026-12-17T06:25:11.344Z"
     },
     {
       "id": "267770",
@@ -4975,7 +5071,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:29.121Z"
+      "scrapedAt": "2026-12-17T06:25:13.786Z"
     },
     {
       "id": "267769",
@@ -5080,7 +5176,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:31.466Z"
+      "scrapedAt": "2026-12-17T06:25:15.837Z"
     },
     {
       "id": "267768",
@@ -5185,7 +5281,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:33.452Z"
+      "scrapedAt": "2026-12-17T06:25:18.241Z"
     },
     {
       "id": "267767",
@@ -5290,7 +5386,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:35.306Z"
+      "scrapedAt": "2026-12-17T06:25:20.558Z"
     },
     {
       "id": "267766",
@@ -5395,7 +5491,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:37.176Z"
+      "scrapedAt": "2026-12-17T06:25:22.600Z"
     },
     {
       "id": "267765",
@@ -5500,112 +5596,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-16T21:20:39.148Z"
-    },
-    {
-      "id": "267764",
-      "title": "مسلسل Avengers Assemble الموسم الثاني الحلقة 14 مترجمة",
-      "url": "https://topcineema.com/%d9%85%d8%b3%d9%84%d8%b3%d9%84-avengers-assemble-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-14-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcineema.com/?p=267764",
-      "image": "https://topcineema.com/wp-content/uploads/2026/12/5xXLD7bR8RpXYAxlo9eIfC6VHSo-scaled-433x650.jpg",
-      "imdbRating": "7",
-      "story": "يدخل فريق المنتقمون في معركة ضد ثانوس للسيطرة على أحجار الأبدية، والدفاع عن الأرض ضد غزو ألترون ومواجهة فرقة سوبريم مع انضمام الرجل النملة للفريق.",
-      "details": {
-        "قسم الانمي": [
-          "مسلسلات اجنبي",
-          "مسلسلات انمي"
-        ],
-        "نوع الانمي": [
-          "اكشن",
-          "كرتون",
-          "مغامرة"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "موعد الصدور": [
-          "2014"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcineema.com/%d9%85%d8%b3%d9%84%d8%b3%d9%84-avengers-assemble-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-14-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-hg0lldjgxk8z.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/hg0lldjgxk8z.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/wqembz431m76",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://okstream.online/d//da5jlhjhi38e.html",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/2QeA3",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/t92c06h7aeqk",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/C6B1E2D172A0F7B",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1fichier.com/?3yklni1vs93m9s6ebcrx",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/c2c854591bf290c79facb1840657c46f",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/rpY2",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/4eLcm",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-16T21:20:41.151Z"
+      "scrapedAt": "2026-12-17T06:25:24.830Z"
     }
   ]
 }
