@@ -2,7 +2,7 @@
   "fileName": "Home.json",
   "description": "مسلسلات الصفحة الأولى مع روابط البث المباشر m3u8 المستخرجة من الشبكة",
   "totalSeries": 54,
-  "lastUpdated": "2026-12-26T21:20:56.055Z",
+  "lastUpdated": "2026-12-27T04:02:50.639Z",
   "series": [
     {
       "id": "247983",
@@ -102,12 +102,18 @@
         },
         {
           "name": "1080p",
+          "url": "https://koramaup.com/j34f",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
           "url": "https://1cloudfile.com/R4io",
           "quality": "1080p",
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:26.904Z"
+      "scrapedAt": "2026-12-27T04:01:06.328Z"
     },
     {
       "id": "270685",
@@ -221,7 +227,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:28.619Z"
+      "scrapedAt": "2026-12-27T04:01:08.474Z"
     },
     {
       "id": "270684",
@@ -335,7 +341,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:30.312Z"
+      "scrapedAt": "2026-12-27T04:01:10.620Z"
     },
     {
       "id": "270683",
@@ -449,7 +455,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:31.999Z"
+      "scrapedAt": "2026-12-27T04:01:12.681Z"
     },
     {
       "id": "270682",
@@ -563,7 +569,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:33.605Z"
+      "scrapedAt": "2026-12-27T04:01:14.653Z"
     },
     {
       "id": "270681",
@@ -677,7 +683,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:35.314Z"
+      "scrapedAt": "2026-12-27T04:01:16.621Z"
     },
     {
       "id": "270670",
@@ -791,7 +797,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:36.985Z"
+      "scrapedAt": "2026-12-27T04:01:18.580Z"
     },
     {
       "id": "270669",
@@ -905,7 +911,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:38.563Z"
+      "scrapedAt": "2026-12-27T04:01:20.537Z"
     },
     {
       "id": "270668",
@@ -1019,7 +1025,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:40.219Z"
+      "scrapedAt": "2026-12-27T04:01:22.491Z"
     },
     {
       "id": "270667",
@@ -1133,7 +1139,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:41.870Z"
+      "scrapedAt": "2026-12-27T04:01:24.441Z"
     },
     {
       "id": "270666",
@@ -1247,7 +1253,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:43.537Z"
+      "scrapedAt": "2026-12-27T04:01:26.281Z"
     },
     {
       "id": "270665",
@@ -1361,7 +1367,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:45.184Z"
+      "scrapedAt": "2026-12-27T04:01:28.338Z"
     },
     {
       "id": "270664",
@@ -1475,7 +1481,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:46.898Z"
+      "scrapedAt": "2026-12-27T04:01:30.286Z"
     },
     {
       "id": "270663",
@@ -1589,7 +1595,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:48.598Z"
+      "scrapedAt": "2026-12-27T04:01:32.346Z"
     },
     {
       "id": "270662",
@@ -1703,7 +1709,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:50.291Z"
+      "scrapedAt": "2026-12-27T04:01:34.196Z"
     },
     {
       "id": "270661",
@@ -1817,7 +1823,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:51.914Z"
+      "scrapedAt": "2026-12-27T04:01:36.049Z"
     },
     {
       "id": "270650",
@@ -1931,7 +1937,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:53.579Z"
+      "scrapedAt": "2026-12-27T04:01:37.888Z"
     },
     {
       "id": "270649",
@@ -2045,7 +2051,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:55.225Z"
+      "scrapedAt": "2026-12-27T04:01:39.943Z"
     },
     {
       "id": "270648",
@@ -2159,7 +2165,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:56.797Z"
+      "scrapedAt": "2026-12-27T04:01:41.883Z"
     },
     {
       "id": "270647",
@@ -2273,7 +2279,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:19:58.444Z"
+      "scrapedAt": "2026-12-27T04:01:44.011Z"
     },
     {
       "id": "270646",
@@ -2387,7 +2393,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:00.103Z"
+      "scrapedAt": "2026-12-27T04:01:45.877Z"
     },
     {
       "id": "270645",
@@ -2501,7 +2507,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:01.785Z"
+      "scrapedAt": "2026-12-27T04:01:47.939Z"
     },
     {
       "id": "270644",
@@ -2615,7 +2621,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:03.366Z"
+      "scrapedAt": "2026-12-27T04:01:49.787Z"
     },
     {
       "id": "270643",
@@ -2729,7 +2735,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:05.010Z"
+      "scrapedAt": "2026-12-27T04:01:51.647Z"
     },
     {
       "id": "270642",
@@ -2843,7 +2849,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:06.671Z"
+      "scrapedAt": "2026-12-27T04:01:53.584Z"
     },
     {
       "id": "270641",
@@ -2957,7 +2963,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:08.308Z"
+      "scrapedAt": "2026-12-27T04:01:55.427Z"
     },
     {
       "id": "270638",
@@ -3071,7 +3077,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:09.966Z"
+      "scrapedAt": "2026-12-27T04:01:57.716Z"
     },
     {
       "id": "270613",
@@ -3185,7 +3191,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:12.085Z"
+      "scrapedAt": "2026-12-27T04:02:00.133Z"
     },
     {
       "id": "270612",
@@ -3299,7 +3305,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:13.748Z"
+      "scrapedAt": "2026-12-27T04:02:02.085Z"
     },
     {
       "id": "270611",
@@ -3413,7 +3419,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:15.433Z"
+      "scrapedAt": "2026-12-27T04:02:04.161Z"
     },
     {
       "id": "270610",
@@ -3527,7 +3533,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:17.117Z"
+      "scrapedAt": "2026-12-27T04:02:06.102Z"
     },
     {
       "id": "270609",
@@ -3641,7 +3647,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:18.703Z"
+      "scrapedAt": "2026-12-27T04:02:08.054Z"
     },
     {
       "id": "270607",
@@ -3755,7 +3761,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:20.363Z"
+      "scrapedAt": "2026-12-27T04:02:09.889Z"
     },
     {
       "id": "270606",
@@ -3869,7 +3875,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:22.015Z"
+      "scrapedAt": "2026-12-27T04:02:11.838Z"
     },
     {
       "id": "270605",
@@ -3983,7 +3989,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:23.666Z"
+      "scrapedAt": "2026-12-27T04:02:13.772Z"
     },
     {
       "id": "270604",
@@ -4097,7 +4103,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:25.314Z"
+      "scrapedAt": "2026-12-27T04:02:15.825Z"
     },
     {
       "id": "270603",
@@ -4211,7 +4217,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:26.973Z"
+      "scrapedAt": "2026-12-27T04:02:17.776Z"
     },
     {
       "id": "270602",
@@ -4325,7 +4331,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:28.634Z"
+      "scrapedAt": "2026-12-27T04:02:19.720Z"
     },
     {
       "id": "270601",
@@ -4439,7 +4445,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:30.300Z"
+      "scrapedAt": "2026-12-27T04:02:21.568Z"
     },
     {
       "id": "270600",
@@ -4553,7 +4559,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:31.950Z"
+      "scrapedAt": "2026-12-27T04:02:23.407Z"
     },
     {
       "id": "270599",
@@ -4667,7 +4673,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:33.608Z"
+      "scrapedAt": "2026-12-27T04:02:25.244Z"
     },
     {
       "id": "270598",
@@ -4781,7 +4787,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:35.275Z"
+      "scrapedAt": "2026-12-27T04:02:27.191Z"
     },
     {
       "id": "270596",
@@ -4895,7 +4901,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:36.915Z"
+      "scrapedAt": "2026-12-27T04:02:29.026Z"
     },
     {
       "id": "270595",
@@ -5009,7 +5015,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:38.587Z"
+      "scrapedAt": "2026-12-27T04:02:30.885Z"
     },
     {
       "id": "270594",
@@ -5123,7 +5129,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:40.184Z"
+      "scrapedAt": "2026-12-27T04:02:32.729Z"
     },
     {
       "id": "270593",
@@ -5237,7 +5243,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:41.840Z"
+      "scrapedAt": "2026-12-27T04:02:34.572Z"
     },
     {
       "id": "270592",
@@ -5351,7 +5357,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:43.503Z"
+      "scrapedAt": "2026-12-27T04:02:36.417Z"
     },
     {
       "id": "270591",
@@ -5465,7 +5471,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:45.179Z"
+      "scrapedAt": "2026-12-27T04:02:38.370Z"
     },
     {
       "id": "270590",
@@ -5579,7 +5585,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:46.849Z"
+      "scrapedAt": "2026-12-27T04:02:40.335Z"
     },
     {
       "id": "270589",
@@ -5693,7 +5699,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:48.424Z"
+      "scrapedAt": "2026-12-27T04:02:42.272Z"
     },
     {
       "id": "270588",
@@ -5807,7 +5813,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:50.097Z"
+      "scrapedAt": "2026-12-27T04:02:44.108Z"
     },
     {
       "id": "270587",
@@ -5921,7 +5927,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:51.754Z"
+      "scrapedAt": "2026-12-27T04:02:45.960Z"
     },
     {
       "id": "270143",
@@ -6035,7 +6041,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:53.408Z"
+      "scrapedAt": "2026-12-27T04:02:47.798Z"
     },
     {
       "id": "270247",
@@ -6185,7 +6191,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-26T21:20:55.055Z"
+      "scrapedAt": "2026-12-27T04:02:49.639Z"
     }
   ]
 }
