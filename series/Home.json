@@ -2,8 +2,118 @@
   "fileName": "Home.json",
   "description": "مسلسلات الصفحة الأولى مع روابط البث المباشر m3u8 المستخرجة من الشبكة",
   "totalSeries": 54,
-  "lastUpdated": "2026-12-30T23:15:19.223Z",
+  "lastUpdated": "2026-12-31T04:52:25.085Z",
   "series": [
+    {
+      "id": "270883",
+      "title": "مسلسل Animal Control الموسم الخامس الحلقة 12 والاخيرة مترجمة",
+      "url": "https://topcineema.cc/%d9%85%d8%b3%d9%84%d8%b3%d9%84-animal-control-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ae%d8%a7%d9%85%d8%b3-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-12-%d9%88%d8%a7%d9%84%d8%a7%d8%ae%d9%8a%d8%b1%d8%a9-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
+      "shortLink": "https://topcineema.cc/?p=270883",
+      "image": "https://topcineema.cc/wp-content/uploads/2026/09/r5F0TxlQjbCZCyCIlYN3QZ5c1gi-scaled-433x650.jpg",
+      "imdbRating": "6.9",
+      "story": "تبدأ حياة مجموعة من العاملين في مجال السيطرة على الحيوانات في التعقّد بسبب البشر، وليس بسبب الحيوانات بالقدر نفسه.",
+      "details": {
+        "قسم المسلسل": [
+          "مسلسلات اجنبي"
+        ],
+        "نوع المسلسل": [
+          "كوميدي"
+        ],
+        "جودة الحلقة": [
+          "1080p WEB-DL"
+        ],
+        "موعد الصدور": [
+          "2026"
+        ],
+        "دولة المسلسل": [
+          "الولايات المتحدة الامريكية"
+        ],
+        "المخرجين": [
+          "Bob Fisher",
+          "Chris Koch",
+          "Jay Chandrasekhar"
+        ],
+        "بطولة": [
+          "Alvina August",
+          "Amy Goodmurphy",
+          "Chris Williams",
+          "Dayah Brar"
+        ]
+      },
+      "watchServers": [
+        {
+          "name": "مشاهدة مباشرة",
+          "url": "https://topcineema.cc/%d9%85%d8%b3%d9%84%d8%b3%d9%84-animal-control-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ae%d8%a7%d9%85%d8%b3-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-12-%d9%88%d8%a7%d9%84%d8%a7%d8%ae%d9%8a%d8%b1%d8%a9-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
+          "quality": "متعدد الجودات",
+          "type": "meta_stream",
+          "m3u8Url": null
+        },
+        {
+          "name": "سيرفر مشاهدة 1",
+          "url": "https://down.vidtube.one/embed-yea0jwxwf348.html",
+          "quality": "متعدد الجودات",
+          "type": "iframe",
+          "m3u8Url": null
+        }
+      ],
+      "downloadServers": [
+        {
+          "name": "1080p - 720p - 480p - 240p",
+          "url": "https://down.vidtube.one/d/yea0jwxwf348.html",
+          "quality": "VideoTube",
+          "type": "pro_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://updown.cam/ca3lmk2w62pv",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://okstream.online/d//j1bz5lm0x6gv.html",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://bowfile.com/2QnlB",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/obhl4ogjx111",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/9C28C878E5270EB",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1fichier.com/?24ppjul17iw4gyc48yiy",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/c0dcd31eea0f50e511c449c3b51317b7",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/2d16q",
+          "quality": "1080p",
+          "type": "download_server"
+        }
+      ],
+      "scrapedAt": "2026-12-31T04:50:42.099Z"
+    },
     {
       "id": "20358",
       "title": "مسلسل The Hardy Boys الموسم الثالث الحلقة 8 والاخيرة مترجمة",
@@ -22,7 +132,7 @@
           "مغامرة"
         ],
         "جودة الحلقة": [
-          "720p WEB-DL"
+          "1080p WEB-DL"
         ],
         "توقيت الحلقة": "45 دقيقة",
         "موعد الصدور": [
@@ -53,7 +163,7 @@
         },
         {
           "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-1fjxqgxtgxrb.html",
+          "url": "https://down.vidtube.one/embed-3howhp9cevxc.html",
           "quality": "متعدد الجودات",
           "type": "iframe",
           "m3u8Url": null
@@ -115,7 +225,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:13:36.151Z"
+      "scrapedAt": "2026-12-31T04:50:44.031Z"
     },
     {
       "id": "20255",
@@ -228,7 +338,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:13:38.126Z"
+      "scrapedAt": "2026-12-31T04:50:45.934Z"
     },
     {
       "id": "20254",
@@ -341,7 +451,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:13:40.050Z"
+      "scrapedAt": "2026-12-31T04:50:47.830Z"
     },
     {
       "id": "20253",
@@ -401,54 +511,60 @@
       "downloadServers": [
         {
           "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/y6f87vv48wy3.html",
+          "url": "https://down.vidtube.one/d/581gvgy09y00.html",
           "quality": "VideoTube",
           "type": "pro_server"
         },
         {
-          "name": "720p",
-          "url": "https://updown.cam/8uxk0wukqkvm",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://updown.cam/3eytggtht39m",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://bowfile.com/9FU5",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://okstream.online/d//leq9k79chfah.html",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://down.mdiaload.com/xlczqcmlbxsq",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://bowfile.com/1urh8",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://ddownload.com/0aoyfkvp1axk",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/2cpols6h5p3s",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://nitroflare.com/view/260BB44787D0908",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/E4537C3180968A3",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://1fichier.com/?64gzove3p114oh3xev3l",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/a6b9024e98d8947c44e4c30deeb817f8",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://1cloudfile.com/efzL",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://koramaup.com/j3gl",
+          "quality": "1080p",
+          "type": "download_server"
+        },
+        {
+          "name": "1080p",
+          "url": "https://1cloudfile.com/1x2g9",
+          "quality": "1080p",
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:13:41.987Z"
+      "scrapedAt": "2026-12-31T04:50:49.733Z"
     },
     {
       "id": "19797",
@@ -499,7 +615,7 @@
         },
         {
           "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-lwu6vqq2ugat.html",
+          "url": "https://down.vidtube.one/embed-y5mh6a02auv5.html",
           "quality": "متعدد الجودات",
           "type": "iframe",
           "m3u8Url": null
@@ -508,60 +624,60 @@
       "downloadServers": [
         {
           "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/lwu6vqq2ugat.html",
+          "url": "https://down.vidtube.one/d/y5mh6a02auv5.html",
           "quality": "VideoTube",
           "type": "pro_server"
         },
         {
-          "name": "720p",
-          "url": "https://updown.cam/j42a12ob79nj",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://updown.cam/kc8mfwb20kn0",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://bowfile.com/5tw1",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://okstream.online/d//3cnqptmf9v4h.html",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://www.salabox.net/a/f/wKa7LLP",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://bowfile.com/2Qmbu",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://down.mdiaload.com/0hkodoic1kxs",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/tdw6p8n3ouj1",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://ddownload.com/tv9boltwl1au",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/FB1771B02B4E79A",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://nitroflare.com/view/5ED51C0DF5DF85B",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/ea1ae5897f1115a86822a726f84fc574",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://1fichier.com/?5o4c4cjidwazwos5swf0",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://koramaup.com/j3gk",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://1cloudfile.com/a2lq",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://1cloudfile.com/1x2g6",
+          "quality": "1080p",
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:13:43.794Z"
+      "scrapedAt": "2026-12-31T04:50:51.636Z"
     },
     {
       "id": "19796",
@@ -612,7 +728,7 @@
         },
         {
           "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-eh5sk55wql21.html",
+          "url": "https://down.vidtube.one/embed-cs5slkf6o57i.html",
           "quality": "متعدد الجودات",
           "type": "iframe",
           "m3u8Url": null
@@ -621,60 +737,60 @@
       "downloadServers": [
         {
           "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/eh5sk55wql21.html",
+          "url": "https://down.vidtube.one/d/cs5slkf6o57i.html",
           "quality": "VideoTube",
           "type": "pro_server"
         },
         {
-          "name": "720p",
-          "url": "https://updown.cam/uyw29xup1req",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://updown.cam/f5jbdh3qybue",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://bowfile.com/5tw0",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://okstream.online/d//h75gan5crnca.html",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://www.salabox.net/a/f/pbwjjh7",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://bowfile.com/1urgt",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://down.mdiaload.com/otm21jnylw4d",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://down.mdiaload.com/xg6dyhuhz02q",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://ddownload.com/o839ls1k1bsk",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://nitroflare.com/view/114A2555D589D2B",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://nitroflare.com/view/235C26F49A6E006",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://rapidgator.net/file/57ea0f51c3fdab096ff71defa1b04d30",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://1fichier.com/?479ht7easzdd1z4ivkmp",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://koramaup.com/j3gj",
+          "quality": "1080p",
           "type": "download_server"
         },
         {
-          "name": "720p",
-          "url": "https://1cloudfile.com/a2lo",
-          "quality": "720p",
+          "name": "1080p",
+          "url": "https://1cloudfile.com/1x2g4",
+          "quality": "1080p",
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:13:46.166Z"
+      "scrapedAt": "2026-12-31T04:50:53.552Z"
     },
     {
       "id": "19338",
@@ -725,7 +841,7 @@
         },
         {
           "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-0dkenke1l0oz.html",
+          "url": "https://down.vidtube.one/embed-utx7lfbuz1kn.html",
           "quality": "متعدد الجودات",
           "type": "iframe",
           "m3u8Url": null
@@ -787,7 +903,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:13:48.114Z"
+      "scrapedAt": "2026-12-31T04:50:55.452Z"
     },
     {
       "id": "19269",
@@ -900,7 +1016,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:13:50.009Z"
+      "scrapedAt": "2026-12-31T04:50:57.340Z"
     },
     {
       "id": "22187",
@@ -1013,7 +1129,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:13:51.952Z"
+      "scrapedAt": "2026-12-31T04:50:59.242Z"
     },
     {
       "id": "22186",
@@ -1126,7 +1242,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:13:53.857Z"
+      "scrapedAt": "2026-12-31T04:51:01.136Z"
     },
     {
       "id": "22185",
@@ -1239,7 +1355,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:13:55.774Z"
+      "scrapedAt": "2026-12-31T04:51:03.028Z"
     },
     {
       "id": "22184",
@@ -1352,7 +1468,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:13:57.665Z"
+      "scrapedAt": "2026-12-31T04:51:04.934Z"
     },
     {
       "id": "22183",
@@ -1465,7 +1581,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:13:59.577Z"
+      "scrapedAt": "2026-12-31T04:51:06.921Z"
     },
     {
       "id": "22182",
@@ -1578,7 +1694,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:01.467Z"
+      "scrapedAt": "2026-12-31T04:51:08.809Z"
     },
     {
       "id": "22181",
@@ -1691,7 +1807,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:03.383Z"
+      "scrapedAt": "2026-12-31T04:51:10.707Z"
     },
     {
       "id": "22180",
@@ -1804,7 +1920,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:05.308Z"
+      "scrapedAt": "2026-12-31T04:51:12.582Z"
     },
     {
       "id": "22179",
@@ -1917,7 +2033,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:07.255Z"
+      "scrapedAt": "2026-12-31T04:51:14.474Z"
     },
     {
       "id": "22115",
@@ -2030,7 +2146,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:09.139Z"
+      "scrapedAt": "2026-12-31T04:51:16.366Z"
     },
     {
       "id": "22178",
@@ -2143,7 +2259,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:11.059Z"
+      "scrapedAt": "2026-12-31T04:51:18.258Z"
     },
     {
       "id": "22177",
@@ -2256,7 +2372,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:12.973Z"
+      "scrapedAt": "2026-12-31T04:51:20.140Z"
     },
     {
       "id": "22176",
@@ -2369,7 +2485,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:14.873Z"
+      "scrapedAt": "2026-12-31T04:51:22.038Z"
     },
     {
       "id": "22163",
@@ -2482,7 +2598,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:16.769Z"
+      "scrapedAt": "2026-12-31T04:51:23.945Z"
     },
     {
       "id": "22162",
@@ -2595,7 +2711,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:18.665Z"
+      "scrapedAt": "2026-12-31T04:51:25.854Z"
     },
     {
       "id": "22161",
@@ -2708,7 +2824,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:20.565Z"
+      "scrapedAt": "2026-12-31T04:51:27.739Z"
     },
     {
       "id": "22160",
@@ -2821,7 +2937,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:22.473Z"
+      "scrapedAt": "2026-12-31T04:51:29.626Z"
     },
     {
       "id": "22159",
@@ -2934,7 +3050,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:24.362Z"
+      "scrapedAt": "2026-12-31T04:51:31.512Z"
     },
     {
       "id": "22158",
@@ -3047,7 +3163,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:26.256Z"
+      "scrapedAt": "2026-12-31T04:51:33.399Z"
     },
     {
       "id": "22157",
@@ -3160,7 +3276,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:28.135Z"
+      "scrapedAt": "2026-12-31T04:51:35.288Z"
     },
     {
       "id": "22156",
@@ -3273,7 +3389,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:29.971Z"
+      "scrapedAt": "2026-12-31T04:51:37.183Z"
     },
     {
       "id": "22155",
@@ -3386,7 +3502,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:31.870Z"
+      "scrapedAt": "2026-12-31T04:51:39.086Z"
     },
     {
       "id": "22096",
@@ -3499,7 +3615,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:33.753Z"
+      "scrapedAt": "2026-12-31T04:51:40.986Z"
     },
     {
       "id": "271283",
@@ -3611,7 +3727,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:35.650Z"
+      "scrapedAt": "2026-12-31T04:51:42.869Z"
     },
     {
       "id": "271282",
@@ -3723,7 +3839,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:37.560Z"
+      "scrapedAt": "2026-12-31T04:51:44.746Z"
     },
     {
       "id": "271285",
@@ -3835,7 +3951,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:39.435Z"
+      "scrapedAt": "2026-12-31T04:51:46.635Z"
     },
     {
       "id": "271284",
@@ -3948,7 +4064,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:41.316Z"
+      "scrapedAt": "2026-12-31T04:51:48.511Z"
     },
     {
       "id": "266189",
@@ -4061,7 +4177,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:43.218Z"
+      "scrapedAt": "2026-12-31T04:51:50.395Z"
     },
     {
       "id": "266188",
@@ -4174,7 +4290,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:45.092Z"
+      "scrapedAt": "2026-12-31T04:51:52.261Z"
     },
     {
       "id": "271266",
@@ -4274,7 +4390,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:46.977Z"
+      "scrapedAt": "2026-12-31T04:51:54.248Z"
     },
     {
       "id": "271154",
@@ -4386,7 +4502,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:48.859Z"
+      "scrapedAt": "2026-12-31T04:51:56.124Z"
     },
     {
       "id": "271102",
@@ -4494,7 +4610,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:50.753Z"
+      "scrapedAt": "2026-12-31T04:51:58.115Z"
     },
     {
       "id": "271101",
@@ -4602,7 +4718,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:52.688Z"
+      "scrapedAt": "2026-12-31T04:52:00.104Z"
     },
     {
       "id": "271100",
@@ -4710,7 +4826,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:54.592Z"
+      "scrapedAt": "2026-12-31T04:52:02.084Z"
     },
     {
       "id": "271099",
@@ -4818,7 +4934,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:56.483Z"
+      "scrapedAt": "2026-12-31T04:52:04.066Z"
     },
     {
       "id": "271098",
@@ -4926,7 +5042,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:14:58.372Z"
+      "scrapedAt": "2026-12-31T04:52:06.061Z"
     },
     {
       "id": "271097",
@@ -5034,7 +5150,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:15:00.262Z"
+      "scrapedAt": "2026-12-31T04:52:08.032Z"
     },
     {
       "id": "271096",
@@ -5142,7 +5258,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:15:02.206Z"
+      "scrapedAt": "2026-12-31T04:52:10.017Z"
     },
     {
       "id": "271095",
@@ -5250,7 +5366,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:15:04.088Z"
+      "scrapedAt": "2026-12-31T04:52:12.077Z"
     },
     {
       "id": "271094",
@@ -5358,7 +5474,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:15:05.982Z"
+      "scrapedAt": "2026-12-31T04:52:14.090Z"
     },
     {
       "id": "271093",
@@ -5466,7 +5582,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:15:07.894Z"
+      "scrapedAt": "2026-12-31T04:52:16.055Z"
     },
     {
       "id": "271092",
@@ -5574,7 +5690,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:15:09.793Z"
+      "scrapedAt": "2026-12-31T04:52:18.026Z"
     },
     {
       "id": "271091",
@@ -5682,7 +5798,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:15:11.681Z"
+      "scrapedAt": "2026-12-31T04:52:19.996Z"
     },
     {
       "id": "270879",
@@ -5790,7 +5906,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:15:13.573Z"
+      "scrapedAt": "2026-12-31T04:52:21.889Z"
     },
     {
       "id": "271035",
@@ -5898,115 +6014,7 @@
           "type": "download_server"
         }
       ],
-      "scrapedAt": "2026-12-30T23:15:16.056Z"
-    },
-    {
-      "id": "271034",
-      "title": "مسلسل The Avengers: Earths Mightiest Heroes الموسم الثاني الحلقة 25 مترجمة",
-      "url": "https://topcineema.cc/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-avengers-earths-mightiest-heroes-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-25-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/",
-      "shortLink": "https://topcineema.cc/?p=271034",
-      "image": "https://topcineema.cc/wp-content/uploads/2026/12/qQqndwtPzgZMKtn6cZGYtqZW8PY-scaled-433x650.jpg",
-      "imdbRating": "8.3",
-      "story": "في الموسم الثاني، تتسلل كائنات فضائية إلى منظمات الأرض وتحلّ محل شخصيات رئيسية، من بينهم كابتن أمريكا. ويتعين على المنتقمين التعامل مع هذا الهلع المنتشر، بينما يواجهون تهديدات كونية جسيمة، بما في ذلك وصول جالاكتوس والصراعات المستمرة التي تشمل دكتور دوم، وإمبراطورية الكري، وغيرهم من الأشرار الكلاسيكيين.",
-      "details": {
-        "قسم المسلسل": [
-          "مسلسلات اجنبي",
-          "مسلسلات انمي"
-        ],
-        "نوع المسلسل": [
-          "اكشن",
-          "كرتون",
-          "مغامرة"
-        ],
-        "جودة الحلقة": [
-          "1080p WEB-DL"
-        ],
-        "موعد الصدور": [
-          "2012"
-        ],
-        "دولة المسلسل": [
-          "الولايات المتحدة الامريكية"
-        ],
-        "بطولة": [
-          "Alex Désert",
-          "Brian Bloom",
-          "Chris Cox",
-          "Colleen OShaughnessey"
-        ]
-      },
-      "watchServers": [
-        {
-          "name": "مشاهدة مباشرة",
-          "url": "https://topcineema.cc/%d9%85%d8%b3%d9%84%d8%b3%d9%84-the-avengers-earths-mightiest-heroes-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d8%ad%d9%84%d9%82%d8%a9-25-%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9/?embedScreen=true",
-          "quality": "متعدد الجودات",
-          "type": "meta_stream",
-          "m3u8Url": null
-        },
-        {
-          "name": "سيرفر مشاهدة 1",
-          "url": "https://down.vidtube.one/embed-z3rz10nsqzry.html",
-          "quality": "متعدد الجودات",
-          "type": "iframe",
-          "m3u8Url": null
-        }
-      ],
-      "downloadServers": [
-        {
-          "name": "1080p - 720p - 480p - 240p",
-          "url": "https://down.vidtube.one/d/z3rz10nsqzry.html",
-          "quality": "VideoTube",
-          "type": "pro_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://updown.cam/pg60tn3aoht8",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://okstream.online/d//yhrhwlj5luq7.html",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://bowfile.com/1uqkt",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://down.mdiaload.com/pexph2mv1p5n",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://nitroflare.com/view/8EDC0B5C26904C4",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://rapidgator.net/file/442dcbe6b8046d28f8813994598ab7d2",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://koramaup.com/j36c",
-          "quality": "1080p",
-          "type": "download_server"
-        },
-        {
-          "name": "1080p",
-          "url": "https://1cloudfile.com/4eRG9",
-          "quality": "1080p",
-          "type": "download_server"
-        }
-      ],
-      "scrapedAt": "2026-12-30T23:15:18.222Z"
+      "scrapedAt": "2026-12-31T04:52:24.085Z"
     }
   ]
 }
